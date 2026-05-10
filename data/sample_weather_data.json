@@ -1,0 +1,56 @@
+{
+    "cities": [
+        {
+            "name": "New York",
+            "current": {
+                "temp_c": 28.5,
+                "humidity": 60,
+                "condition": "Partly Cloudy",
+                "wind_kph": 15.0
+            },
+            "forecast": [
+                {"date": "2026-05-11", "max_temp_c": 30.0, "min_temp_c": 22.0, "rain_chance": 10},
+                {"date": "2026-05-12", "max_temp_c": 29.0, "min_temp_c": 20.0, "rain_chance": 80}
+            ]
+        },
+        {
+            "name": "London",
+            "current": {
+                "temp_c": 18.0,
+                "humidity": 85,
+                "condition": "Rain",
+                "wind_kph": 20.0
+            },
+            "forecast": [
+                {"date": "2026-05-11", "max_temp_c": 19.0, "min_temp_c": 12.0, "rain_chance": 90},
+                {"date": "2026-05-12", "max_temp_c": 21.0, "min_temp_c": 14.0, "rain_chance": 20}
+            ]
+        },
+        {
+            "name": "Dubai",
+            "current": {
+                "temp_c": 42.0,
+                "humidity": 30,
+                "condition": "Clear",
+                "wind_kph": 10.0
+            },
+            "forecast": [
+                {"date": "2026-05-11", "max_temp_c": 43.0, "min_temp_c": 30.0, "rain_chance": 0},
+                {"date": "2026-05-12", "max_temp_c": 41.0, "min_temp_c": 28.0, "rain_chance": 0}
+            ]
+        },
+        {
+            "name": "Mumbai",
+            "current": {
+                "temp_c": 32.0,
+                "humidity": 88,
+                "condition": "Thunderstorm",
+                "wind_kph": 25.0
+            },
+            "forecast": [
+                {"date": "2026-05-11", "max_temp_c": 33.0, "min_temp_c": 26.0, "rain_chance": 100},
+                {"date": "2026-05-12", "max_temp_c": 34.0, "min_temp_c": 27.0, "rain_chance": 60}
+            ]
+        }
+    ]
+}

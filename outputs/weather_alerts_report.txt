@@ -1,0 +1,15 @@
+=== WEATHER FORECAST & ALERT REPORT ===
+
+--- CURRENT WEATHER ALERTS ---
+[ALERT] London: High Humidity Alert! Current humidity is 85%.
+[ALERT] London: Bad Weather Alert! Current condition is 'Rain'.
+[ALERT] Dubai: High Temperature Alert! Current temp is 42.0°C.
+[ALERT] Mumbai: High Humidity Alert! Current humidity is 88%.
+
+--- FORECAST WARNINGS ---
+[FORECAST WARNING] New York on 2026-05-12: High chance of rain (80%).
+[FORECAST WARNING] London on 2026-05-11: High chance of rain (90%).
+[FORECAST WARNING] Dubai on 2026-05-11: High max temperature expected (43.0°C).
+[FORECAST WARNING] Dubai on 2026-05-12: High max temperature expected (41.0°C).
+[FORECAST WARNING] Mumbai on 2026-05-11: High chance of rain (100%).
+[FORECAST WARNING] Mumbai on 2026-05-12: High chance of rain (60%).

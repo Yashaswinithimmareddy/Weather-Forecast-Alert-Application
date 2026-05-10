@@ -1,0 +1,5 @@
+City,Temperature (C),Humidity (%),Condition,Wind Speed (km/h)
+New York,28.5,60,Partly Cloudy,15.0
+London,18.0,85,Rain,20.0
+Dubai,42.0,30,Clear,10.0
+Mumbai,32.0,88,Thunderstorm,25.0
